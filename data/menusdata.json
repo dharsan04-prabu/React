@@ -1,0 +1,56 @@
+{
+    "menus": [
+        {
+            "id": 1,
+            "name": "idli",
+            "image": "http://localhost:3000/assets/food1.jpg",
+            "price": 30
+            
+        },
+        {
+            "id": 2,
+            "name": "Dosa",
+            "image": "http://localhost:3000/assets/food2.jpg",
+            "price": 40
+            
+        },
+        {
+            "id": 3,
+            "name": "Biriyani",
+            "image": "http://localhost:3000/assets/food3.jpg",
+            "price": 120
+            
+        },
+        {
+            "id": 4,
+            "name": "pasta",
+            "image": "http://localhost:3000/assets/food4.jpg",
+            "price": 220
+            
+        },
+        {
+            "id":5,
+            "name":"friedrice",
+            "image":"http://localhost:3000/assets/food5.jpg",
+            "price":120
+        },
+        {
+             "id":6,
+            "name":"Chicken Burger",
+            "image":"http://localhost:3000/assets/food6.jpg",
+            "price":100
+        },
+        {
+             "id":7,
+            "name":"Chocolate Lava Icecream",
+            "image":"http://localhost:3000/assets/food7.jpg",
+            "price":150
+        },
+        {
+             "id":8,
+            "name":"Veg Chilli Pizza",
+            "image":"http://localhost:3000/assets/food8.jpg",
+            "price":80
+        }
+    ]
+}
